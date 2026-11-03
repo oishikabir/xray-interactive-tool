@@ -1,6 +1,6 @@
 # Ewald Lab
 
-**Live demo:** https://oishikabir30.github.io/ewald-lab/
+**Live demo:** https://oishikabir.github.io/ewald-lab/
 
 Ewald Lab is an interactive simulator for single-crystal X-ray diffraction. It runs in any modern web browser and needs no installation. It follows one idea from start to finish: how atoms scattering X-rays turn into the rows of a `strong.refl` spot list from DIALS.
 
